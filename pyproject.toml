@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pmo-toolkit"
+version = "1.0.0"
+description = "Integration management office toolkit for a bank merger: gap analysis, requirements traceability, RAID log, milestones and automated status reports in Excel and Word."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["openpyxl>=3.1", "python-docx>=1.1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.setuptools]
+packages = ["pmo"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
